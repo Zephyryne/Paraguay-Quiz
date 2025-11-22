@@ -1,0 +1,21 @@
+{ "Py": [
+        { "question": "Guess the department", "answer": ["Concepción"], "image_url": "https://raw.githubusercontent.com/Zephyryne/Paraguay-Quiz/refs/heads/main/PY01.png"},
+        { "question": "Guess the department", "answer": ["San Pedro","Saint Peter"], "image_url": "https://raw.githubusercontent.com/Zephyryne/Paraguay-Quiz/refs/heads/main/PY02.png"},
+        { "question": "Guess the department", "answer": ["Cordillera"], "image_url": "https://raw.githubusercontent.com/Zephyryne/Paraguay-Quiz/refs/heads/main/PY03.png"},
+        { "question": "Guess the department", "answer": ["Guairá"], "image_url": "https://raw.githubusercontent.com/Zephyryne/Paraguay-Quiz/refs/heads/main/PY04.png"},
+        { "question": "Guess the department", "answer": ["Caaguazú"], "image_url": "https://raw.githubusercontent.com/Zephyryne/Paraguay-Quiz/refs/heads/main/PY05.png"},
+        { "question": "Guess the department", "answer": ["Caazapá"], "image_url": "https://raw.githubusercontent.com/Zephyryne/Paraguay-Quiz/refs/heads/main/PY06.png"},
+        { "question": "Guess the department", "answer": ["Itapúa"], "image_url": "https://raw.githubusercontent.com/Zephyryne/Paraguay-Quiz/refs/heads/main/PY07.png"},
+        { "question": "Guess the department", "answer": ["Misiones"], "image_url": "https://raw.githubusercontent.com/Zephyryne/Paraguay-Quiz/refs/heads/main/PY08.png"},
+        { "question": "Guess the department", "answer": ["Paraguarí"], "image_url": "https://raw.githubusercontent.com/Zephyryne/Paraguay-Quiz/refs/heads/main/PY09.png"},
+        { "question": "Guess the department", "answer": ["Alto Paraná","Upper Parana"], "image_url": "https://raw.githubusercontent.com/Zephyryne/Paraguay-Quiz/refs/heads/main/PY10.png"},
+        { "question": "Guess the department", "answer": ["Central"], "image_url": "https://raw.githubusercontent.com/Zephyryne/Paraguay-Quiz/refs/heads/main/PY11.png"},
+        { "question": "Guess the department", "answer": ["Ñeembucú"], "image_url": "https://raw.githubusercontent.com/Zephyryne/Paraguay-Quiz/refs/heads/main/PY12.png"},
+        { "question": "Guess the department", "answer": ["Amambay"], "image_url": "https://raw.githubusercontent.com/Zephyryne/Paraguay-Quiz/refs/heads/main/PY13.png"},
+        { "question": "Guess the department", "answer": ["Canindeyú"], "image_url": "https://raw.githubusercontent.com/Zephyryne/Paraguay-Quiz/refs/heads/main/PY14.png"},
+        { "question": "Guess the department", "answer": ["Presidente Hayes","President Hayes"], "image_url": "https://raw.githubusercontent.com/Zephyryne/Paraguay-Quiz/refs/heads/main/PY15.png"},
+        { "question": "Guess the department", "answer": ["Alto Paraguay","Upper Paraguay"], "image_url": "https://raw.githubusercontent.com/Zephyryne/Paraguay-Quiz/refs/heads/main/PY16.png"},
+        { "question": "Guess the department", "answer": ["Boquerón"], "image_url": "https://raw.githubusercontent.com/Zephyryne/Paraguay-Quiz/refs/heads/main/PY19.png"},
+        { "question": "Guess the department", "answer": ["Asunción"], "image_url": "https://raw.githubusercontent.com/Zephyryne/Paraguay-Quiz/refs/heads/main/PYASU.png"}
+    ]
+}
